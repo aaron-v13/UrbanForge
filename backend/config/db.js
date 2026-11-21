@@ -1,5 +1,5 @@
 const dns = require("dns");
-const mongoose = require("mongoose");
+const mongoose = require("mongoose");                       // external module in current file 
 
 // Fix for Windows / ISP DNS blocking MongoDB SRV queries (querySrv ECONNREFUSED)
 try {
@@ -8,13 +8,13 @@ try {
     // Keep default DNS if setServers is restricted
 }
 
-async function connectDB() {
+async function connectDB() {                                // wraps anything into a promise
     const mongoUri = process.env.MONGODB_URI || "mongodb://127.0.0.1:27017/urbanforge";
     try {
-        await mongoose.connect(mongoUri, {
+        await mongoose.connect(mongoUri, {                  // waits till we get a promise
             serverSelectionTimeoutMS: 5000 // 5 seconds timeout
         });
-        console.log(`[MongoDB] Connected successfully to Atlas/Mongo: ${mongoUri.replace(/:([^@]+)@/, ":****@")}`);
+        console.log(`[MongoDB] Connected successfully to Atlas/Mongo: ${mongoUri.replace(/:([^@]+)@/, ":****@")}`);             // replaces the password 
     } catch (error) {
         console.warn(`[MongoDB] Could not connect to MongoDB (${error.message}). Operating with JSON file fallback.`);
     }

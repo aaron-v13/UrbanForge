@@ -48,10 +48,10 @@ app.use(
         saveUninitialized: false,
         cookie: {
             httpOnly: true,
-            sameSite: "lax",
-            secure: false,
-            maxAge: 7 * 24 * 60 * 60 * 1000
-        }
+            sameSite: "lax",                            // cross site request 
+            secure: false,                              // allows cookie to be sent over http 
+            maxAge: 7 * 24 * 60 * 60 * 1000             // how long cookie remains valid 
+        }   
     })
 );
 
