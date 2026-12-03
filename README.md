@@ -1,13 +1,14 @@
 # UrbanForge
-3D City Modelling Simulator
-Design. Build. Visualize.
+## 3D City Modelling Simulator
+## Design. Build. Visualize.
 
 UrbanForge is a browser-based 3D city modelling simulator that provides
 an interactive workspace for creating and visualizing urban layouts. It
 combines a web application interface with a Three.js-powered 3D
 environment, allowing users to load 3D assets and arrange them within a
 city scene.
-Overview
+
+## Overview
 UrbanForge is designed to make 3D city construction more accessible
 through a web-based interface. Instead of relying entirely on complex
 desktop modelling software, users can work with 3D objects inside an
@@ -18,28 +19,29 @@ application. - A Three.js scene for real-time 3D rendering. - 3D model
 loading and asset management. - Object selection and transformation
 controls. - A Node.js and Express backend for application routes and
 server-side functionality.
-Features
-3D City-Building Workspace
+
+## Features
+### 3D City-Building Workspace
 - Interactive 3D environment powered by Three.js.
 - Ground plane and grid-based workspace.
 - Camera navigation using OrbitControls.
 - 3D model integration using GLTFLoader.
-Object Interaction
+### Object Interaction
 - Select objects in the 3D scene using raycasting.
 - Move, rotate, and scale selected objects using TransformControls.
 - Remove selected objects.
 - Use keyboard shortcuts for common editing actions.
-Application Interface
+### Application Interface
 - Home, Dashboard, Help, About, and Login sections.
 - Navigation and controls designed around the city-building workflow.
 - Authentication-related interface and backend routes.
-Backend
+### Backend
 - Node.js runtime with Express.js.
 - Modular route and configuration structure.
 - Authentication-related request handling.
 - MongoDB connectivity and file-based storage support, according to
   the configured application environment.
-Technology Stack
+## Technology Stack
   Area              Technologies
   Frontend          HTML5, CSS3, JavaScript
 3D Rendering      Three.js
@@ -50,14 +52,6 @@ Backend           Node.js, Express.js
 Database          MongoDB
 Templating        EJS
 Version Control   Git, GitHub
-Keyboard Shortcuts
-  Key          Action
-  W          Translation mode
-E          Rotation mode
-R          Scaling mode
-Esc        Deselect the selected object
-Delete     Remove the selected object
-Arrow keys   Navigation controls
 
 Shortcut behavior may depend on the active workspace and current
 selection.
@@ -80,8 +74,8 @@ UrbanForge/
 └── README.md
 Some frontend files may also be located in the project root or in
 separate page-specific folders.
-Getting Started
-Prerequisites
+## Getting Started
+### Prerequisites
 Install the following before running the application:
 - Node.js and npm
 - Git
@@ -127,7 +121,7 @@ configured frontend development server.
   them.
 - Use appropriately optimized models to help maintain smooth browser
   rendering.
-Development Notes
+## Development Notes
 - Keep frontend UI logic separate from Three.js scene and interaction
   logic where practical.
 - Keep backend routes, configuration, and services modular.
@@ -138,7 +132,7 @@ Development Notes
   load.
 - Avoid committing .env, database credentials, generated secrets, or
   private user data.
-Current Scope
+## Current Scope
 UrbanForge focuses on browser-based 3D city construction and
 visualization. Its core workflow is based on the 3D workspace, model
 integration, object selection, and object transformations.
